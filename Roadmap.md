@@ -1,7 +1,7 @@
 ## Prepare a last Python 2.x release (estimated release date April 19)
 * Fix current issues
 * Update documentation
-* Ensure Bambi code is up to date with the last PyMC3 and Stan releases
+* Ensure Bambi code is up to date with the last PyMC3 and PyStan releases
 
 ## Prepare first ArviZ-integrated release (estimated release date June 23)
 * Update code to Python 3 only (follow arviz/numpy python 3.x version support)
