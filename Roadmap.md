@@ -1,5 +1,5 @@
 ## Prepare a last Python 2.x release (estimated release date April 19)
-* Fix current issues
+* Fix current issues (probably we should restrict to bugs)
 * Update documentation
 * Ensure Bambi code is up to date with the last PyMC3 and PyStan releases
 
