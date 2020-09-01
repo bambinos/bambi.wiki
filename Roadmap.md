@@ -7,7 +7,7 @@ Short term (next one or two releases)
 * Improve documentation
 * Work on [porting code](https://github.com/bambinos/Bambi_resources) from books
     * Regression and other stories
-    * Statistical Rethiking
+    * Statistical Rethinking
 
 Long term (~ next year)
 * Think about long-term features
