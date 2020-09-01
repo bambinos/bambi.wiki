@@ -1,9 +1,13 @@
 Short term (next one or two releases)
 
 * Consolidate ArviZ integration
- * Document new functionality
- * Support new functionality (including loo-related diagnostics)
+    * Document new functionality
+    * Support new functionality (including loo-related diagnostics)
 * Revisit default priors see [#230](https://github.com/bambinos/bambi/issues/230)
+* Improve documentation
+* Work on [porting code](https://github.com/bambinos/Bambi_resources) from books
+    * Regression and other stories
+    * Statistical Rethiking
 
 Long term (~ next year)
 * Think about long-term features
