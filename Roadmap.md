@@ -1,11 +1,11 @@
 ## Wishlist for Bambi 0.5.0
 
-* Implement new families such as Beta and T and add usage examples [#310](https://github.com/bambinos/bambi/issues/310), [#311](https://github.com/bambinos/bambi/issues/311), [#312](https://github.com/bambinos/bambi/issues/312)
+* ~Implement new families such as Beta and T and add usage examples [#310](https://github.com/bambinos/bambi/issues/310), [#311](https://github.com/bambinos/bambi/issues/311), [#312](https://github.com/bambinos/bambi/issues/312)~
 * Add a `.info()` or `.describe()` method to `Model` that prints model information similarily to print methods in R for model objects ([example](https://mc-stan.org/rstanarm/articles/continuous.html#linear-regression-example))
-* Make getting started section executable [#293](https://github.com/bambinos/bambi/issues/293)
-* Add a `.predict()` method to `Model`. We first need to update [formulae](https://github.com/bambinos/formulae) so that any used transformation has memory about values used in the transformation (e.g. `scale(x)` remembers the original mean an std values of `x`) [#105](https://github.com/bambinos/bambi/issues/105)
+* ~Make getting started section executable [#293](https://github.com/bambinos/bambi/issues/293)~
+* ~Add a `.predict()` method to `Model`. We first need to update [formulae](https://github.com/bambinos/formulae) so that any used transformation has memory about values used in the transformation (e.g. `scale(x)` remembers the original mean an std values of `x`) [#105](https://github.com/bambinos/bambi/issues/105)~
 * Save and load model. Not decided if they should be methods in `Model` or separated functions. [#259](https://github.com/bambinos/bambi/issues/259)
-* ...
+
 
 ## Wishlist for Bambi 0.6.0
 
