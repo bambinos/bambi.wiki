@@ -11,22 +11,21 @@
 
 * Splines. This first requires to update [formulae](https://github.com/bambinos/formulae) [#214](https://github.com/bambinos/bambi/issues/215)
 * Gaussian processes. This *may* require to update [formulae](https://github.com/bambinos/formulae) [#215](https://github.com/bambinos/bambi/issues/214)
-* ...
 
 ## Long term
 
 * Revisit and expand tests in general
-* Decrease our dependency on statsmodels
+* ~Decrease our dependency on statsmodels~
 * Consolidate ArviZ integration
     * Document new functionality
     * Support new functionality (including loo-related diagnostics)
-* Add/improve examples
-* Revisit default priors see [#230](https://github.com/bambinos/bambi/issues/230)
+* ~Add/improve examples~ (this is always and ongoing effort, but we can say this has been achieved compared to the previous stage)
+* ~Revisit default priors see [#230](https://github.com/bambinos/bambi/issues/230)~
 * Work on [porting code](https://github.com/bambinos/Bambi_resources) from books
     * Regression and other stories
     * Statistical Rethinking
 * INLA support
 * Allow "R-side" covariance structures and covariance priors in general (for varying effects too) [#110](https://github.com/bambinos/bambi/issues/110)
-* Bambi fails when p > n [#278](https://github.com/bambinos/bambi/issues/278)
+* ~Bambi fails when p > n [#278](https://github.com/bambinos/bambi/issues/278)~
 * Add example of posterior predictive sampling (and or check) [#252](https://github.com/bambinos/bambi/issues/252)
-* Add example of prior predictive sampling (and or check) [#251](https://github.com/bambinos/bambi/issues/251)
+* ~Add example of prior predictive sampling (and or check) [#251](https://github.com/bambinos/bambi/issues/251)~
