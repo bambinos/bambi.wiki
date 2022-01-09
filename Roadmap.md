@@ -4,18 +4,22 @@
 * [x] Multinomial models [#318](https://github.com/bambinos/bambi/issues/318)
 * [ ] Gaussian processes [#214](https://github.com/bambinos/bambi/issues/214)
 
-
 ## Wishlist for 2022
 
 ### Examples
 
 Add examples for the following cases:
+
 * [ ] Offsets [#418](https://github.com/bambinos/bambi/issues/418).
 * [ ] Potentials[#384](https://github.com/bambinos/bambi/issues/384). Don't forget to explain what is a potential and where the name comes from.
 * [ ] Beta family [#369](https://github.com/bambinos/bambi/issues/369).
 * [ ] Categorical family [#436](https://github.com/bambinos/bambi/issues/436).
 * [ ] Posterior predictive check [#252](https://github.com/bambinos/bambi/issues/252). I think we already use it in some places, but it is not advertised enough.
 * [ ] Piecewise regression [#437](https://github.com/bambinos/bambi/issues/437). 
+
+### Book ports
+
+[Bayes Rules](https://www.bayesrulesbook.com/) book is a good candidate for Bambi. It uses `rstanarm` quite a lot and we have (almost?) all the features needed to reproduce the book.
 
 ### Add formula object
 
