@@ -1,23 +1,37 @@
-## Wishlist for Bambi 0.5.0
-
-* ~Implement new families such as Beta and T and add usage examples [#310](https://github.com/bambinos/bambi/issues/310), [#311](https://github.com/bambinos/bambi/issues/311), [#312](https://github.com/bambinos/bambi/issues/312)~
-* ~Add a `.info()` or `.describe()` method to `Model` that prints model information similarily to print methods in R for model objects ([example](https://mc-stan.org/rstanarm/articles/continuous.html#linear-regression-example))~. We don't have the exact same thing, but there's a rich output when you print a model now.
-* ~Make getting started section executable [#293](https://github.com/bambinos/bambi/issues/293)~
-* ~Add a `.predict()` method to `Model`. We first need to update [formulae](https://github.com/bambinos/formulae) so that any used transformation has memory about values used in the transformation (e.g. `scale(x)` remembers the original mean an std values of `x`) [#105](https://github.com/bambinos/bambi/issues/105)~
-* Save and load model. Not decided if they should be methods in `Model` or separated functions. [#259](https://github.com/bambinos/bambi/issues/259)
-
-
-## Wishlist for Bambi 0.6.0
-
-* Splines. This first requires to update [formulae](https://github.com/bambinos/formulae) [#214](https://github.com/bambinos/bambi/issues/215)
-* Gaussian processes. This *may* require to update [formulae](https://github.com/bambinos/formulae) 
-
 ## Wishlist for Bambi 0.7.0
 
-* Splines. Partially available after [#408](https://github.com/bambinos/bambi/pull/408) is merged.
-* Multinomial models [#318](https://github.com/bambinos/bambi/issues/318)
-* Gaussian processes [#214](https://github.com/bambinos/bambi/issues/214)
+* [x] Splines.
+* [x] Multinomial models [#318](https://github.com/bambinos/bambi/issues/318)
+* [ ] Gaussian processes [#214](https://github.com/bambinos/bambi/issues/214)
 
+
+## Wishlist for 2022
+
+### Examples
+
+Add examples for the following cases:
+* [ ] Offsets [#418](https://github.com/bambinos/bambi/issues/418).
+* [ ] Potentials[#384](https://github.com/bambinos/bambi/issues/384). Don't forget to explain what is a potential and where the name comes from.
+* [ ] Beta family [#369](https://github.com/bambinos/bambi/issues/369).
+* [ ] Categorical family [#436](https://github.com/bambinos/bambi/issues/436).
+* [ ] Posterior predictive check [#252](https://github.com/bambinos/bambi/issues/252). I think we already use it in some places, but it is not advertised enough.
+* [ ] Piecewise regression. 
+
+### Add formula object
+
+This formula object will allow us to pass multiple formulas for different components of the model. We take the **distributional model** term from brms ([this vignette](https://cran.r-project.org/web/packages/brms/vignettes/brms_distreg.html)), which says:
+
+> [...] refer to a model, in which we can specify predictor terms for all parameters of the assumed response distribution. 
+
+In other words, we not only have predictors for the mean, but also predictors for other parameters such as the dispersion. For example, this enables heteroskedastic linear regression models. 
+
+### Distributional models
+
+The type of models just mentioned above.
+
+### Prior class
+
+It would be really nice if we could move forward with what it is in [#365](https://github.com/bambinos/bambi/issues/365). At some point, we're going to face it. For example, if we allow distributional models and we use the same predictor for the mean and the standard deviation. How do we allow users to use different priors for each case?
 
 ## Long term
 
