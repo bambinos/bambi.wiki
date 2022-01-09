@@ -11,7 +11,7 @@
 Add examples for the following cases:
 
 * [ ] Offsets [#418](https://github.com/bambinos/bambi/issues/418).
-* [ ] Potentials[#384](https://github.com/bambinos/bambi/issues/384). Don't forget to explain what is a potential and where the name comes from.
+* [ ] Potentials [#384](https://github.com/bambinos/bambi/issues/384). Don't forget to explain what is a potential and where the name comes from.
 * [ ] Beta family [#369](https://github.com/bambinos/bambi/issues/369).
 * [ ] Categorical family [#436](https://github.com/bambinos/bambi/issues/436).
 * [ ] Posterior predictive check [#252](https://github.com/bambinos/bambi/issues/252). I think we already use it in some places, but it is not advertised enough.
