@@ -15,7 +15,7 @@ Add examples for the following cases:
 * [ ] Beta family [#369](https://github.com/bambinos/bambi/issues/369).
 * [ ] Categorical family [#436](https://github.com/bambinos/bambi/issues/436).
 * [ ] Posterior predictive check [#252](https://github.com/bambinos/bambi/issues/252). I think we already use it in some places, but it is not advertised enough.
-* [ ] Piecewise regression. 
+* [ ] Piecewise regression [#437](https://github.com/bambinos/bambi/issues/437). 
 
 ### Add formula object
 
@@ -32,6 +32,13 @@ The type of models just mentioned above.
 ### Prior class
 
 It would be really nice if we could move forward with what it is in [#365](https://github.com/bambinos/bambi/issues/365). At some point, we're going to face it. For example, if we allow distributional models and we use the same predictor for the mean and the standard deviation. How do we allow users to use different priors for each case?
+
+### A more efficient approach for categorical predictors
+
+At the moment, both numerical and categorical predictors go into the same design matrix **X** and they contribute to the model via `pm.math.dot(X, beta)`. It would be more efficient to do a regular dot product for numerical variables, but we could do it more efficiently if we use sparse multiplication for categorical predictors. There's still some research to do, though.
+
+The same idea applies to group-specific effects. It's more likely to have high sparse settings here.
+
 
 ## Long term
 
