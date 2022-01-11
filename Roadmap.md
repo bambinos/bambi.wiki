@@ -12,7 +12,7 @@ Add examples for the following cases:
 * [ ] Piecewise regression [#437](https://github.com/bambinos/bambi/issues/437). 
 * [ ] Add example of posterior predictive sampling (and or check) [#252](https://github.com/bambinos/bambi/issues/252)
 
-### Book [ports](https://github.com/bambinos/Bambi_resources)
+### Book [ports](https://github.com/bambinos/educational-resources)
 
 * [Bayes Rules](https://www.bayesrulesbook.com/) book is a good candidate for Bambi. It uses `rstanarm` quite a lot and we have (almost?) all the features needed to reproduce the book.
 
