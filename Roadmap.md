@@ -1,10 +1,4 @@
-## Wishlist for Bambi 0.7.0
-
-* [x] Splines.
-* [x] Multinomial models [#318](https://github.com/bambinos/bambi/issues/318)
-* [ ] Gaussian processes [#214](https://github.com/bambinos/bambi/issues/215)
-
-## Wishlist for 2022
+## Goals for 2022
 
 ### Examples
 
@@ -16,10 +10,15 @@ Add examples for the following cases:
 * [ ] Categorical family [#436](https://github.com/bambinos/bambi/issues/436).
 * [ ] Posterior predictive check [#252](https://github.com/bambinos/bambi/issues/252). I think we already use it in some places, but it is not advertised enough.
 * [ ] Piecewise regression [#437](https://github.com/bambinos/bambi/issues/437). 
+* [ ] Add example of posterior predictive sampling (and or check) [#252](https://github.com/bambinos/bambi/issues/252)
 
-### Book ports
+### Book [ports](https://github.com/bambinos/Bambi_resources)
 
-[Bayes Rules](https://www.bayesrulesbook.com/) book is a good candidate for Bambi. It uses `rstanarm` quite a lot and we have (almost?) all the features needed to reproduce the book.
+* [Bayes Rules](https://www.bayesrulesbook.com/) book is a good candidate for Bambi. It uses `rstanarm` quite a lot and we have (almost?) all the features needed to reproduce the book.
+
+* Assess status of current ports
+    * Regression and other stories
+    * Statistical Rethinking
 
 ### Add formula object
 
@@ -43,34 +42,23 @@ At the moment, both numerical and categorical predictors go into the same design
 
 The same idea applies to group-specific effects. It's more likely to have high sparse settings here.
 
-## Use PyMC 4.x
+### Use PyMC 4.x
 
 Once we have an stable PyMC 4.0 release we should move Bambi to work with that version.
 
 
-## Add BART
+### Add BART
 
 Bayesian additive regression trees are often praised in the literature as model that "generally works" with almost no tuning needed from the user (often the comparison is made against GPs). So it may be good to have an option in Bambi to run them. This should be done after we move Bambi to use PyMC 4.x. As BART offers an heuristic for variable importance it could be nice to see how it behaves compared to projpred
 
 
-## Add projection predictive variable selection
+### Add projection predictive variable selection
 
 [Projection predictive variable selection for generalized linear models](https://mc-stan.org/projpred/)
 
-## Long term
+### Other topics
 
-* Revisit and expand tests in general
-* ~Decrease our dependency on statsmodels~
-* Consolidate ArviZ integration
-    * Document new functionality
-    * Support new functionality (including loo-related diagnostics)
-* ~Add/improve examples~ (this is always and ongoing effort, but we can say this has been achieved compared to the previous stage)
-* ~Revisit default priors see [#230](https://github.com/bambinos/bambi/issues/230)~
-* Work on [porting code](https://github.com/bambinos/Bambi_resources) from books
-    * Regression and other stories
-    * Statistical Rethinking
 * INLA support
+* Gaussian processes
 * Allow "R-side" covariance structures and covariance priors in general (for varying effects too) [#110](https://github.com/bambinos/bambi/issues/110)
-* ~Bambi fails when p > n [#278](https://github.com/bambinos/bambi/issues/278)~
-* Add example of posterior predictive sampling (and or check) [#252](https://github.com/bambinos/bambi/issues/252)
-* ~Add example of prior predictive sampling (and or check) [#251](https://github.com/bambinos/bambi/issues/251)~
+
