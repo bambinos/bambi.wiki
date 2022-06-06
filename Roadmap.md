@@ -42,6 +42,10 @@ At the moment, both numerical and categorical predictors go into the same design
 
 The same idea applies to group-specific effects. It's more likely to have high sparse settings here.
 
+### Use PyMC 4.x ✅ 
+
+Once we have an stable PyMC 4.0 release we should move Bambi to work with that version.
+
 ### Add BART
 
 Bayesian additive regression trees are often praised in the literature as model that "generally works" with almost no tuning needed from the user (often the comparison is made against GPs). So it may be good to have an option in Bambi to run them. This should be done after we move Bambi to use PyMC 4.x. As BART offers an heuristic for variable importance it could be nice to see how it behaves compared to projpred
