@@ -36,7 +36,9 @@ Projection predictive inference is a method used for variable selection, and it 
 Currently, Bambi only supports Projection predictive inference for a few models, for instance, not all families are supported, also hierarchies are not supported. This project aims to expand the width of models that can be used to perform projection predictive inference. 
 
 ### Potential mentors:
+
 * Osvaldo Martin
+* Tomás Capretto
 
 ### Info
 * Hours: 350
