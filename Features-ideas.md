@@ -19,3 +19,19 @@ slopes:
 * counterfactual slopes - grid of values to generate a hypothetical dataset (I am not so sure how this is different from conditional marginal effects since a grid of values is being used to compute this also. Anytime a grid of values is used to compute a pairwise grid, it is a hypothetical dataset).
 
 These lists were compiled by cross referencing the main vignette's for slopes and comparisons and identifying "main" areas of functionality differences. (edited) 
+
+## General
+
+* Shared hyperpriors [#687](https://github.com/bambinos/bambi/issues/687)
+* R2D2 implementation [#647](https://github.com/bambinos/bambi/issues/647)
+* Better priors for a log-link function with low frequency [#643](https://github.com/bambinos/bambi/issues/643)
+* Use a sparse matrix for group specific effects [#545](https://github.com/bambinos/bambi/issues/545)
+    * This is more a formulae thing than a Bambi thing, but smaller updates will be needed on Bambi too.
+* Non-linear effects
+    * There's some work done at https://github.com/tomicapretto/bambi/tree/nlexprs but it's not finished
+* Examples
+    * Potentials
+    * Offset
+    * Variational inference
+    * JAX-based samplers
+    * Piecewise regression 
