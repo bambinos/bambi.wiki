@@ -22,10 +22,10 @@ When writing your proposal, choose some specific tasks and make sure your propos
 ## Expected benefits of working on Bambi
 Students who work on Bambi can expect their skills to grow in
 
-* Bayesian Inference libraries
+* Bayesian Inference libraries such as PyMC
 * Bayesian modeling 
 * InfereneData/Xarray usage (depending on the project)
-* ???
+* PyData stack (NumPy, SciPy, Matplotlib, Pandas, etc.)
 
 
 ***
