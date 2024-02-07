@@ -16,7 +16,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 
 
 1. [Projection predictive variable selection](#Projection-predictive-variable-selection)
-
+1. [Better defaults priors](#Better-defaults-priors)
 
 
 ## Expected benefits of working on Bambi
@@ -43,5 +43,21 @@ Currently, Bambi only supports Projection predictive inference for a few models,
 ### Info
 * Hours: 350
 * Expected outcome: An expansion of the scope of models suitable for projection predictive inference, not necessarily feature-parity with Bambi's models. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
+* Skills required: Python, statistics
+* Difficulty: Medium
+
+## Better defaults priors
+
+Prior distributions for high-dimensional linear regression require specifying a joint distribution for the unobserved regression coefficients, which is inherently difficult. This contrast with the current default in Bambi that sets indepdent normals. To overcame this issues priors such as [R2D2](https://www.tandfonline.com/doi/full/10.1080/01621459.2020.1825449) and [R2D2M2](https://arxiv.org/abs/2208.07132) have been proposed in the literature. Implementing these prior distributions in Bambi would requiere the ability shared priors between terms. This project aims to implement these priors in Bambi to allow users to fit high-dimensional linear regression models with more useful default priors.
+
+### Potential mentors:
+
+* Tomás Capretto
+* Osvaldo Martin
+
+
+### Info
+* Hours: 350
+* Expected outcome: Better default priors. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
 * Skills required: Python, statistics
 * Difficulty: Medium
