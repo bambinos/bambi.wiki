@@ -20,6 +20,12 @@ slopes:
 
 These lists were compiled by cross referencing the main vignette's for slopes and comparisons and identifying "main" areas of functionality differences. (edited) 
 
+
+## Bayesian additive regression trees (BART)
+
+Adding support for [PyMC-BART](https://www.pymc.io/projects/bart/en/latest/).
+
+
 ## General
 
 * Shared hyperpriors [#687](https://github.com/bambinos/bambi/issues/687)
