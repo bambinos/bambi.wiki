@@ -4,12 +4,12 @@ New contributors should first read the [contributing guide](https://github.com/b
 
 To be considered as a GSoC student, you should make a PR to Bambi. It can be something small, like a doc fix or a simple bug fix. 
 
-If you are a student interested in participating, please contact us ¿¿¿VIA???.
+If you are a student interested in participating, please contact us [GitHub discussions](https://github.com/bambinos/bambi/discussions)
 
 
 # Projects
 
-Below is a list of possible topics for your GSoC project, we are also open to other topics, contact us on ¿¿¿VIA???
+Below is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [GitHub discussions](https://github.com/bambinos/bambi/discussions)
 
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project contact us.  We will not accept 175h applications from people with whom we haven't discussed their time commitments before applying.
@@ -42,6 +42,6 @@ Currently, Bambi only supports Projection predictive inference for a few models,
 
 ### Info
 * Hours: 350
-* Expected outcome: An expansion of the scope of models suitable for projection predictive inference, not necessary feature-parity with Bambi's models. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
+* Expected outcome: An expansion of the scope of models suitable for projection predictive inference, not necessarily feature-parity with Bambi's models. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
 * Skills required: Python, statistics
 * Difficulty: Medium
