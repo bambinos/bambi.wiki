@@ -54,8 +54,9 @@ Prior distributions for high-dimensional linear regression require specifying a 
 ### Potential mentors:
 
 * Tomás Capretto
-* Osvaldo Martin
 * Gabriel Stechschulte
+* Osvaldo Martin
+* Juan Orduz
 
 
 ### Info
