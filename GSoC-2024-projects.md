@@ -61,3 +61,20 @@ Prior distributions for high-dimensional linear regression require specifying a 
 * Expected outcome: Better default priors. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
 * Skills required: Python, statistics
 * Difficulty: Medium
+
+
+## Support BART
+
+Bayesian Additive Regression Trees (BART) is a flexible non-parametric approach to linear regression. In a nutshell, an unknown function is approximated by a sum of trees. Prior are used to keep the trees shallow and the leave-values small. In other words each tree a single tree is unable to "learn" the unknown function but the sum of many trees can provide a flexible fit.
+A probabilistic programming-friendly version of BART is implemented in the package PyMC-BART. This project is about allowing Bambi to fit BART models. 
+
+### Potential mentors:
+
+* Osvaldo Martin
+* Tomás Capretto
+
+### Info
+* Hours: 350
+* Expected outcome: Support for BART-models within Bambi. One or more notebook examples can be added to Bambi's docs demonstrating the new features and providing useful advice for practitioners.  
+* Skills required: Python, statistics
+* Difficulty: Medium
