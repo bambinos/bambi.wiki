@@ -17,6 +17,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 
 1. [Projection predictive variable selection](#Projection-predictive-variable-selection)
 1. [Better defaults priors](#Better-defaults-priors)
+1. [Support BART](#Support-BART)
 
 
 ## Expected benefits of working on Bambi
