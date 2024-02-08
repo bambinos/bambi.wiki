@@ -55,6 +55,7 @@ Prior distributions for high-dimensional linear regression require specifying a 
 
 * Tomás Capretto
 * Osvaldo Martin
+* Gabriel Stechschulte
 
 
 ### Info
@@ -73,6 +74,7 @@ A probabilistic programming-friendly version of BART is implemented in the packa
 
 * Osvaldo Martin
 * Tomás Capretto
+* Gabriel Stechschulte
 
 ### Info
 * Hours: 350
